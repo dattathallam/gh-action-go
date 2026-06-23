@@ -1,0 +1,12 @@
+name: 'Go Word Counter'
+description: 'Counts words in a text input using a Go binary compiled inside Docker'
+inputs:
+  text:
+    description: 'Text to count words in'
+    required: true
+outputs:
+  word-count:
+    description: 'Number of words in the input text'
+runs:
+  using: 'docker'
+  image: 'Dockerfile'
