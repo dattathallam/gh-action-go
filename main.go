@@ -18,7 +18,7 @@ func main() {
 	words := strings.Fields(text)
 	count := len(words)
 
-	a.Infof("Input text: %q", text)
+	a.Infof("Input text1: %q", text)
 	a.Infof("Word count1: %d", count)
 	a.SetOutput("word-count", fmt.Sprintf("%d", count))
 }
