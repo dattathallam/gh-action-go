@@ -19,6 +19,6 @@ func main() {
 	count := len(words)
 
 	a.Infof("Input text: %q", text)
-	a.Infof("Word count: %d", count)
+	a.Infof("Word count1: %d", count)
 	a.SetOutput("word-count", fmt.Sprintf("%d", count))
 }
